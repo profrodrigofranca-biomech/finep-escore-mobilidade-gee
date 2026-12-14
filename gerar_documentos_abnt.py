@@ -744,9 +744,8 @@ def documento_metodos():
     par(doc, f"As análises foram feitas em Python {VERS['python']}, com pandas {VERS['pandas']}, NumPy {VERS['numpy']}, "
              f"SciPy {VERS['scipy']} (Virtanen et al., 2020), statsmodels {VERS['statsmodels']} (Seabold; Perktold, 2010), cuja função "
              f"gee foi usada com cov_type = \"bias_reduced\", e matplotlib {VERS['matplotlib']} para as figuras. O código completo da "
-             f"análise (analise_gee_escore_mobilidade.py e gerar_documentos_abnt.py), com a lista de versões das bibliotecas "
-             f"(requirements.txt), está disponível publicamente em {URL_REPO} (França, 2026) e também como material suplementar. "
-             "Os dados individuais dos participantes não fazem parte do repositório.")
+             f"análise, com a lista de versões das bibliotecas, está disponível como material suplementar e, publicamente, "
+             f"no GitHub (França, 2026): {URL_REPO}. Os dados individuais dos participantes não fazem parte do repositório.")
     titulo(doc, "Referências")
     for ref in REFS:
         p = par(doc, ref, indent=False, align="left")
