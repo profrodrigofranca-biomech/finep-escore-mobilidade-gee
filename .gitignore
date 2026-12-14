@@ -1,0 +1,13 @@
+# ambiente e cache
+.venv/
+__pycache__/
+*.pyc
+# dados e resultados (não publicar)
+outputs/
+*.xlsx
+*.xls
+*.csv
+*.pkl
+*.docx
+*.pdf
+*.png

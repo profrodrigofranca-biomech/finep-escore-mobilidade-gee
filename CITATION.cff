@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Se usar este código, cite-o como abaixo."
+title: "finep-escore-mobilidade-gee: análise por equações de estimação generalizadas do Escore de Mobilidade Funcional no ensaio clínico FINEP (NCT06970470)"
+authors:
+  - family-names: "França"
+    given-names: "Rodrigo Alves"
+date-released: 2026-12-14
+license: MIT
+repository-code: "https://github.com/profrodrigofranca-biomech/finep-escore-mobilidade-gee"
+references:
+  - type: article
+    title: "Development and characterization of a composite functional mobility score in hyperkyphotic older adults: integrating gait, isokinetic trunk and shoulder strength, and physical activity level"
+    authors:
+      - family-names: "França"
+        given-names: "Rodrigo Alves"
+      - family-names: "Printes"
+        given-names: "Clarissa Biehl"
+      - family-names: "Brauner"
+        given-names: "Fabiane de Oliveira"
+      - family-names: "Maisonnave"
+        given-names: "Ivon Gretel Winkler"
+      - family-names: "Baptista"
+        given-names: "Rafael Reimann"
+    journal: "Journal of Bodywork and Movement Therapies"
+    volume: 49
+    start: 82
+    end: 86
+    year: 2027
+    doi: "10.1016/j.jbmt.2026.11.035"
